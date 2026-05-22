@@ -11,6 +11,8 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Sobre from "./routes/Sobre.jsx";
 import Home from "./routes/Home.jsx";
 import Blog from './routes/Blog.jsx';
+import Login from './routes/Login.jsx';
+import PainelAdmin from './routes/PainelAdmin.jsx';
 
 // Website Routes
 
@@ -34,6 +36,14 @@ const routes = createBrowserRouter([
       {
         path: "blog",
         element: <Blog />
+      },
+      {
+        path: "login",
+        element: <Login />
+      },
+      {
+        path: "paineladmin",
+        element: <PainelAdmin />
       }
     ],
   },
