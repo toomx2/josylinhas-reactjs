@@ -13,6 +13,7 @@ import Home from "./routes/Home.jsx";
 import Blog from './routes/Blog.jsx';
 import Login from './routes/Login.jsx';
 import PainelAdmin from './routes/PainelAdmin.jsx';
+import Parcerias from './routes/Parcerias.jsx';
 
 // Website Routes
 
@@ -44,6 +45,10 @@ const routes = createBrowserRouter([
       {
         path: "paineladmin",
         element: <PainelAdmin />
+      },
+      {
+        path: "parcerias",
+        element: <Parcerias />
       }
     ],
   },
